@@ -1,0 +1,3 @@
+Invoke-WebRequest https://fluxer.dev/install.ps1 -OutFile install.ps1
+Invoke-WebRequest https://fluxer.dev/install.ps1.sha256 -OutFile install.ps1.sha256
+(Get-FileHash .\install.ps1 -Algorithm SHA256).Hash -eq (Get-Content .\install.ps1.sha256).Split()[0]
